@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">"蓝牙调试器"</string>
+
+
+    <string-array name="toy_data_dir" >
+        <item>Transmit</item>
+        <item>Receive</item>
+    </string-array>
+
+
+    <string-array name="toy_data_type" >
+        <item>bool</item>
+        <item>byte</item>
+        <item>short</item>
+        <item>int</item>
+        <item>float</item>
+    </string-array>
+    <string name="not_connected">Device not connected</string>
+    <string name="only_hc_05">Only Bluetooth Classic devices are supported</string>
+
+
+</resources>

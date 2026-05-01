@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dialog_back"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/dialog_title_back"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="5dp">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="8dp"
+            android:src="@drawable/gear_white" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="设置变量的数值"
+            android:textColor="#fff"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/value_info2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text="设置变量数值"
+        android:textAlignment="textStart"
+        android:textColor="#444"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/toy_edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:background="@drawable/white_round_rect"
+        android:ems="10"
+        android:hint="输入数值"
+        android:inputType="numberSigned|number|numberDecimal"
+        android:padding="3dp"
+        android:paddingStart="8dp"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/value_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text="设置增减步长"
+        android:textAlignment="textStart"
+        android:textColor="#444"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/toy_edit_step"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:background="@drawable/white_round_rect"
+        android:ems="10"
+        android:hint="输入步长值，仅浮点变量支持小数"
+        android:inputType="numberSigned|number|numberDecimal"
+        android:padding="3dp"
+        android:paddingStart="8dp"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/toy_edit_cancel_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1"
+            android:minHeight="36dp"
+            android:text="取消" />
+
+        <Button
+            android:id="@+id/toy_edit_confirm_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1"
+            android:minHeight="36dp"
+            android:text="确定" />
+
+    </LinearLayout>
+
+
+</LinearLayout>

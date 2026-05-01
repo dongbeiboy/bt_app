@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1976D2</color>
+    <color name="colorPrimaryDark">#1565C0</color>
+    <color name="colorAccent">#FF6F00</color>
+
+    <color name="md3_primary">#1565C0</color>
+    <color name="md3_onPrimary">#FFFFFF</color>
+    <color name="md3_primaryContainer">#D1E4FF</color>
+    <color name="md3_onPrimaryContainer">#001D36</color>
+
+    <color name="md3_secondary">#1565C0</color>
+    <color name="md3_onSecondary">#FFFFFF</color>
+    <color name="md3_secondaryContainer">#D1E4FF</color>
+    <color name="md3_onSecondaryContainer">#001D36</color>
+
+    <color name="md3_background">#FDFBFF</color>
+    <color name="md3_onBackground">#1A1C1E</color>
+    <color name="md3_surface">#FDFBFF</color>
+    <color name="md3_onSurface">#1A1C1E</color>
+    <color name="md3_surfaceVariant">#E0E2EC</color>
+    <color name="md3_onSurfaceVariant">#44474E</color>
+
+    <color name="md3_error">#BA1A1A</color>
+    <color name="md3_onError">#FFFFFF</color>
+
+    <color name="md3_outline">#74777F</color>
+    <color name="md3_outlineVariant">#C4C6D0</color>
+
+    <color name="md3_statusBar">#0D47A1</color>
+    <color name="md3_bottomNav">#FFFFFF</color>
+    <color name="md3_cardBackground">#FFFFFF</color>
+    <color name="md3_divider">#E0E0E0</color>
+    <color name="md3_textPrimary">#1A1C1E</color>
+    <color name="md3_textSecondary">#5F6368</color>
+    <color name="md3_chipBackground">#E8E8E8</color>
+</resources>

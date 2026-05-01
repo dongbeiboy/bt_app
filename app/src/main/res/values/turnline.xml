@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="turnline">
+
+        <item>
+            No change（\\n 0A）
+        </item>
+        <item>
+            \\r: 0D
+        </item>
+        <item>
+            \\r\\n: 0D 0A
+        </item>
+        <item>
+           Remove
+        </item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_devices"
+        android:icon="@android:drawable/ic_menu_share"
+        android:title="设备" />
+    <item
+        android:id="@+id/nav_talk"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="对话" />
+    <item
+        android:id="@+id/nav_control"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="调试" />
+    <item
+        android:id="@+id/nav_buttons"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="按钮" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="设置" />
+</menu>

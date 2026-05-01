@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#eee"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#6e8ab6"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/data_pack_help_back_button"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:src="@drawable/back_to_main" />
+
+        <ImageView
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:src="@drawable/seperator" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="50dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingStart="15dp"
+            android:text="数据包说明"
+            android:textAlignment="center"
+            android:textColor="#fff"
+            android:textSize="18sp" />
+
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:text="1.协议介绍"
+                android:textColor="#000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:text="    本应用在调试模式下采用了非常简单的协议来确保传输稳定。也就是说，每次发送数据时都要将要发送的数据打包，即在要发送的数据前后分别加入包头字节、校验字节和包尾字节以避免传输过程中的混乱。"
+                android:textColor="#444"
+                android:textSize="14sp" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:text="2.数据包结构"
+                android:textColor="#000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:text="    数据包的结构非常简单，主要包含四个部分：包头、原数据、校验和与包尾。"
+                android:textColor="#444"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:id="@+id/imageView6"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_margin="10dp"
+                android:background="#fff"
+                android:padding="10dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/pack_structure" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:text="3.原数据组成"
+                android:textColor="#000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:text="    原数据就是要收发的数据，原数据的构成方式很简单，由五种可选的数据类型的数组组成。"
+                android:textColor="#444"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:id="@+id/imageView8"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_margin="10dp"
+                android:background="#fff"
+                android:padding="20dp"
+                android:src="@drawable/raw_data_structure" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:text="    bool（布尔）逻辑值可以帮助你轻松实现开关控制，bool取值只能取0或者1，每8个bool值才会占用一个字节。\n    byte 变量同单片机中的char，是有符号的数值，取值范围为-128~127。\n    short 变量取值范围更大，为-32768~32767，占用两个字节。\n    int  变量取值范围为正负20亿以内，占用4字节。\n    float 变量为浮点型的变量，可以表示小数，占4字节。\n    你可以根据实际调试过程的添加并命名这些变量"
+                android:textColor="#444"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

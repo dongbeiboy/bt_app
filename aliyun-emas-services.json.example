@@ -1,0 +1,49 @@
+{
+  "config": {
+	"emas.appKey":"YOUR_APP_KEY",
+	"emas.appSecret":"YOUR_APP_SECRET",
+	"emas.packageName":"com.xz.bt.mcu.android",
+	"hotfix.idSecret":"YOUR_HOTFIX_ID_SECRET",
+	"hotfix.rsaSecret":"YOUR_HOTFIX_RSA_SECRET",
+	"httpdns.accountId":"YOUR_ACCOUNT_ID",
+	"httpdns.secretKey":"YOUR_HTTPDNS_SECRET",
+	"appmonitor.tlog.rsaSecret":"YOUR_TLOG_RSA_SECRET",
+	"appmonitor.rsaSecret":"YOUR_APPMONITOR_RSA_SECRET"
+  },
+  "services": {
+	"hotfix_service":{
+		"status":1,
+		"version":"3.4.1"
+	},
+	"ha-adapter_service":{
+		"status":1,
+		"version":"1.2.5.0-open"
+	},
+	"feedback_service":{
+		"status":1,
+		"version":"3.5.1"
+	},
+	"httpdns_service":{
+		"status":1,
+		"version":"2.6.7"
+	},
+	"tlog_service":{
+		"status":1,
+		"version":"1.2.0"
+	},
+	"apm_service":{
+		"status":1,
+		"version":"1.1.6.0"
+	},
+	"cps_service":{
+		"status":1,
+		"version":"3.9.5"
+	},
+	"man_service":{
+		"status":1,
+		"version":"1.2.7"
+	}
+  },
+  "use_maven":true,
+  "proguard_keeplist":"..."
+}

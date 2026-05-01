@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dialog_back"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/dialog_title_back"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="5dp">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="8dp"
+            android:src="@drawable/gear_white" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="设置能量槽上下限"
+            android:textColor="#fff"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/button_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:text="此开关链接了。。类型的变量，取值范围为。。。"
+        android:textAlignment="center"
+        android:textColor="#444"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/textView23"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text="设定能量100%时的数值:"
+        android:textColor="#000"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/on_edit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:background="@drawable/device_item"
+        android:ems="10"
+        android:inputType="numberSigned|number|numberDecimal"
+        android:padding="3dp"
+        android:paddingStart="10dp"
+        android:text="1"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/textView25"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text="设定能量0%时的数值:"
+        android:textColor="#000"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/off_edit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:background="@drawable/device_item"
+        android:ems="10"
+        android:inputType="numberSigned|number|numberDecimal"
+        android:padding="3dp"
+        android:paddingStart="10dp"
+        android:text="0"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/textView26"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="如果输入框中数据为空，则默认为0。"
+        android:textAlignment="center"
+        android:textColor="#444"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:minWidth="125dp"
+        android:minHeight="36dp"
+        android:text="OK" />
+
+
+</LinearLayout>

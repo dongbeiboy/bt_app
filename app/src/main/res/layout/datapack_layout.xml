@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ccc"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#6e8ab6"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/data_pack_back_button"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:src="@drawable/back_to_main" />
+
+        <ImageView
+            android:id="@+id/imageView18"
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:src="@drawable/seperator" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:padding="5dp"
+                android:src="@drawable/edit_pack" />
+
+            <TextView
+                android:id="@+id/textView22"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:paddingStart="10dp"
+                android:text="数据包结构设置"
+                android:textAlignment="center"
+                android:textColor="#fff"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:src="@drawable/seperator" />
+
+        <ImageView
+            android:id="@+id/data_pack_help"
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:padding="10dp"
+            android:paddingTop="12dp"
+            android:src="@drawable/help_white" />
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/data_pack_view_parent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/tx_data_pack_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="3dp"
+                android:background="@drawable/data_pack_struct_rect"
+                android:orientation="vertical"
+                android:paddingBottom="5dp">
+
+                <com.xz.bt.mcu.android.MyViews.PercentView
+                    android:id="@+id/percent_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="5dp" />
+
+                <TextView
+                    android:id="@+id/tx_data_pack_length"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="发送数据包 -- 总长度 20 字节"
+                    android:textAlignment="center"
+                    android:textSize="12sp"
+                    android:visibility="visible" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:paddingTop="5dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView50"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_head_rect" />
+
+                        <TextView
+                            android:id="@+id/textView51"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="包头\n1字节"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imageView41"
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView14"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_bool_rect" />
+
+                        <TextView
+                            android:id="@+id/tx_data_pack_nn_bool"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="bool\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+
+                    <ImageView
+                        android:id="@+id/imageView40"
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView30"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_byte_rect" />
+
+                        <TextView
+                            android:id="@+id/tx_data_pack_nn_byte"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="byte\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+
+                    <ImageView
+                        android:id="@+id/imageView31"
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView32"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_short_rect" />
+
+                        <TextView
+                            android:id="@+id/tx_data_pack_nn_short"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="short\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imageView34"
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView35"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_int_rect" />
+
+                        <TextView
+                            android:id="@+id/tx_data_pack_nn_int"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="int\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imageView37"
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView38"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_float_rect" />
+
+                        <TextView
+                            android:id="@+id/tx_data_pack_nn_float"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="float\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/imageView43"
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/imageView44"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_tail_rect" />
+
+                        <TextView
+                            android:id="@+id/textView45"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="校+尾\n2字节"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/tx_data_pack_view_bool"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/tx_data_pack_view_byte"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/tx_data_pack_view_short"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/tx_data_pack_view_int"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/tx_data_pack_view_float"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                </LinearLayout>
+            </ScrollView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rx_data_pack_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="3dp"
+                android:background="@drawable/data_pack_struct_rect"
+                android:orientation="vertical"
+                android:paddingBottom="5dp">
+
+                <com.xz.bt.mcu.android.MyViews.PercentView
+                    android:id="@+id/rx_percent_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="5dp" />
+
+                <TextView
+                    android:id="@+id/rx_data_pack_length"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="接收数据包 -- 总长度 20 字节"
+                    android:textAlignment="center"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:paddingTop="5dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_head_rect" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="包头\n1字节"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_bool_rect" />
+
+                        <TextView
+                            android:id="@+id/rx_data_pack_nn_bool"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="bool\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+
+                    <ImageView
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_byte_rect" />
+
+                        <TextView
+                            android:id="@+id/rx_data_pack_nn_byte"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="byte\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+
+                    <ImageView
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_short_rect" />
+
+                        <TextView
+                            android:id="@+id/rx_data_pack_nn_short"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="short\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_int_rect" />
+
+                        <TextView
+                            android:id="@+id/rx_data_pack_nn_int"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="int\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_float_rect" />
+
+                        <TextView
+                            android:id="@+id/rx_data_pack_nn_float"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="float\n0"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:src="@drawable/seperator" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="bottom"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/pack_tail_rect" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="校+尾\n2字节"
+                            android:textAlignment="center"
+                            android:textColor="#444"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/rx_data_pack_view_bool"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/rx_data_pack_view_byte"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/rx_data_pack_view_short"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/rx_data_pack_view_int"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                    <com.xz.bt.mcu.android.MyViews.DataPackView
+                        android:id="@+id/rx_data_pack_view_float"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp" />
+
+                </LinearLayout>
+            </ScrollView>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/set_data_pack_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <TextView
+                android:id="@+id/textView17"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="10dp"
+                android:text="通信模式设置"
+                android:textColor="#000" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:background="@drawable/white_round_rect"
+                android:padding="5dp">
+
+                <RadioGroup
+                    android:id="@+id/trans_mode_group"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:checkedButton="@id/trans_mode_always"
+                    android:gravity="start"
+                    android:orientation="vertical">
+
+                    <RadioButton
+                        android:id="@+id/trans_mode_always"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:checked="false"
+                        android:text="定时发送" />
+
+                    <RadioButton
+                        android:id="@+id/trans_mode_listener"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="不发送，仅接收" />
+
+                    <RadioButton
+                        android:id="@+id/trans_mode_on_touch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="仅操作控件时发送" />
+                </RadioGroup>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:text="定时发送间隔 (ms)"
+                android:textColor="#000" />
+
+            <EditText
+                android:id="@+id/trans_always_period"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:background="@drawable/white_round_rect"
+                android:ems="10"
+                android:inputType="number"
+                android:paddingStart="10dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:text="50"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:text="控件操作模式发送间隔 (ms)"
+                android:textColor="#000" />
+
+            <EditText
+                android:id="@+id/trans_on_touch_period"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:layout_marginStart="10sp"
+                android:background="@drawable/white_round_rect"
+                android:ems="10"
+                android:inputType="number"
+                android:paddingStart="10dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:text="30"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/textView20"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:text="由于蓝牙模块的速度限制，如果发送间隔太短有可能出现通信堵塞情况。请根据实际蓝牙模块速率、串口波特率以及每包的数据大小酌情设置发送间隔。"
+                android:textAlignment="center"
+                android:textColor="#f43"
+                android:textSize="12sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:text="控件操作时额外发送次数"
+                android:textColor="#000" />
+
+            <EditText
+                android:id="@+id/trans_repeat_times"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:layout_marginStart="10sp"
+                android:background="@drawable/white_round_rect"
+                android:ems="10"
+                android:inputType="number"
+                android:paddingStart="10dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:text="0"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/data_pack_parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#fff"
+        android:orientation="horizontal"
+        android:paddingTop="5dp">
+
+        <LinearLayout
+            android:id="@+id/tx_data_pack_layout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/tx_data_pack_img"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:padding="4dp"
+                android:src="@drawable/tx_data_pack_b" />
+
+            <TextView
+                android:id="@+id/datapacktext1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="发送数据包"
+                android:textAlignment="center"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/rx_data_pack_layout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/rx_data_pack_img"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:padding="4dp"
+                android:src="@drawable/rx_data_pack_a" />
+
+            <TextView
+                android:id="@+id/textView5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="接收数据包"
+                android:textAlignment="center"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/set_data_pack_layout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/set_data_pack_img"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:padding="4dp"
+                android:src="@drawable/set_data_pack_a" />
+
+            <TextView
+                android:id="@+id/textView13"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="通信模式"
+                android:textAlignment="center"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
