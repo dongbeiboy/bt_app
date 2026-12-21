@@ -25,8 +25,9 @@ public class SplashActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        Intent intent = new Intent(this, ReportService.class);
-        startService(intent);
+        // 上报服务已停用
+        // Intent intent = new Intent(this, ReportService.class);
+        // startService(intent);
 
         setContentView(R.layout.splash_layout);
 

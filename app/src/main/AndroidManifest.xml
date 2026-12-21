@@ -101,9 +101,11 @@
                 android:resource="@xml/file_path" />
         </provider>
 
+        <!-- 上报服务已停用
         <service android:name=".ReportService">
 
         </service>
+        -->
 
     </application>
 

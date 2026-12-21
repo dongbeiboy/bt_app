@@ -2052,7 +2052,8 @@ public class MainActivity extends Activity {
     protected void onDestroy() {
 
         unregisterReceiver(fileEventReceiver);
-        ReportService.uploadUsage(this);
+        // 上报服务已停用
+        // ReportService.uploadUsage(this);
         destroyAutpSend();
         saveProjectListOptions();
         saveOptions();
